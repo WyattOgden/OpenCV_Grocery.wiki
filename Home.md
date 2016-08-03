@@ -31,5 +31,5 @@ If you follow these steps correctly and make the necessary adjustments, installa
 # Including libraries in main from include directory
 Following the tutorial, your directory for includes should have been set to a directory like "c:\opencv-master\mybuild\install\include. Meaning that all includes you make start within this directory.
 
-For example, opencv2 is a file within include that holds multiple libraries. To include a library from this folder the include looks like: #include <opencv2\opencv.hpp>.
+For example, opencv2 is a file within include that holds multiple libraries. To include a library from this folder the include looks like: `#include <opencv2\opencv.hpp>`.
 
